@@ -57,8 +57,8 @@ For a plain-English walkthrough of every step with outputs, open [`notebooks/wal
 ## Quick start
 
 ```bash
-git clone <this-repo-url>
-cd loan-default-risk
+git clone https://github.com/LadyStephania/loan-default-risk-prediction.git
+cd loan-default-risk-prediction
 pip install -r requirements.txt
 
 python -m src.train                              # trains, writes reports/ and models/
