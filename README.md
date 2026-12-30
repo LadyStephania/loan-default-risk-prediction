@@ -2,6 +2,8 @@
 
 Predicting whether a credit card customer will **default next month**, using six months of billing and repayment history. Compares a logistic regression baseline against an **XGBoost** model and explains what drives the predictions.
 
+**[Try the live demo](https://ladystephania.github.io/loan-default-risk-prediction/)**: enter a customer's history and watch the estimate change.
+
 ![ROC curve](reports/figures/roc_curve.png)
 
 ## Live demo
