@@ -6,11 +6,11 @@ Predicting whether a credit card customer will **default next month**, using six
 
 ## Live demo
 
-The [`docs/`](docs/) folder is a static web page where you enter a customer's history and see their estimated default risk. The trained XGBoost model runs **in the browser** (no server), and its output matches the Python model to 6 decimal places.
+**[Try it here: ladystephania.github.io/loan-default-risk-prediction](https://ladystephania.github.io/loan-default-risk-prediction/)**
 
-- **Try it locally:** `cd docs && python -m http.server 8000`, then open <http://localhost:8000>.
-- **Host it free:** in the GitHub repo go to *Settings → Pages*, choose *Deploy from a branch*, branch `main`, folder `/docs`.
-- **Rebuild after retraining:** `python -m src.export_web`, then `node tests/parity_check.js` to confirm the page still matches Python.
+Enter a customer's billing and repayment history and see their estimated chance of defaulting next month. The trained XGBoost model runs **in your browser** (no server), and its output matches the Python model to 6 decimal places. The page lives in [`docs/`](docs/).
+
+To run it locally: `cd docs && python -m http.server 8000`, then open <http://localhost:8000>. After retraining, rebuild the page's model with `python -m src.export_web` and run `node tests/parity_check.js` to confirm it still matches Python.
 
 ## Results
 
